@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+    --dark-gray: #2C2926;
+    --gray2: rgba(86, 79, 64, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+a,
+li,
+button {
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+
+
+.main {
+    background: var(--dark-gray);
+}
